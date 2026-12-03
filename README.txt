@@ -8,6 +8,7 @@ the page, its data (embedded in the page and also in data/atlas.json) and the d3
 Contents
   index.html                     the atlas (self-contained)
   d3.min.js                      charting library
+  img/                           street photos by Conan Millen
   data/atlas.json                all figures, model results and map boundaries used by the atlas
   scripts/build_atlas_data.py    script that computed data/atlas.json from Data_for_FA.sav
 

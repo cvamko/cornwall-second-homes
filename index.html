@@ -132,6 +132,10 @@ select:focus-visible,button:focus-visible,a:focus-visible{outline-color:var(--ha
 .nav{background:#0d0f10;border-bottom:1px solid #2d3438}.nav a{color:#f4f4f1}.nav a:hover{border-color:var(--gorse)}
 .defs li::before{background:var(--harb)}.defs li.neg::before{background:var(--gorse)}
 @media(prefers-reduced-motion:no-preference){.hero .kpi b{animation:rise .7s ease-out both}@keyframes rise{from{opacity:.2;transform:translateY(8px)}}}
+.wdtm{background:light-dark(#e8f4f5,#0f2326);border-left:4px solid var(--harb);padding:10px 14px;margin:14px 0;font-size:15px;line-height:1.5;max-width:none;color:var(--ink)}
+.wdtm>b:first-child{display:block;font-weight:600;color:var(--harb);margin-bottom:3px}
+.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}.photos figure{margin:0}.photos img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;max-height:520px}.photos figcaption{font-size:13px;line-height:1.45;color:var(--mute);margin-top:6px}
+@media(max-width:600px){.photos{gap:10px}.photos figcaption{font-size:12px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -172,6 +176,10 @@ select:focus-visible,button:focus-visible,a:focus-visible{outline-color:var(--ha
  <div><b>Community and belonging</b><p>Do people who move in get involved in the community? Is a local buyer better than an outsider? Is there a sense of Cornish unity in resisting second homes, and does shared history bring people together?</p></div>
  <div><b>Tourism and politics</b><p>Does tourism help sustain Cornwall's culture and heritage? How far do people feel represented by national government and by local authorities?</p></div>
 </div></div>
+<div class="photos">
+ <figure><img src="img/housing-justice.jpg" width="960" height="1200" alt="A yellow and black sticker on a lamp post reading 'No more holiday lets or second homes. Housing justice for Cornwall!'"><figcaption>&lsquo;No more holiday lets or second homes&rsquo;: a campaign sticker on a high street in Cornwall. Photo: Conan Millen</figcaption></figure>
+ <figure><img src="img/housing-for-all.jpg" width="960" height="1200" alt="A fluorescent sticker on a lamp post reading 'No 2nd homes, housing for all', with a cartoon house chasing a man carrying a bag of money"><figcaption>&lsquo;No 2nd homes, housing for all&rsquo;: grassroots opposition to second homes on the streets of Cornwall. Photo: Conan Millen</figcaption></figure>
+</div>
 </div></section>
 
 <section class="band alt" id="who"><div class="wrap">
@@ -182,6 +190,8 @@ select:focus-visible,button:focus-visible,a:focus-visible{outline-color:var(--ha
  <div><h3>Income and employment</h3><div class="rows" id="demo2"></div></div>
 </div>
 <div class="explain" id="whotext"></div>
+<div class="wdtm"><b>What does that mean?</b> The people who answered are not a mirror of Cornwall: four in ten call themselves Cornish and half are under 35. So when Cornish respondents look different from others, part of that is simply that they are younger. The section on nation and generation untangles the two.</div>
+
 </div></section>
 
 <section class="band" id="views"><div class="wrap">
@@ -191,6 +201,8 @@ select:focus-visible,button:focus-visible,a:focus-visible{outline-color:var(--ha
 <div class="controls" id="itemctl"><button data-g="ident" aria-pressed="true">By identity</button><button data-g="age" aria-pressed="false">By age</button><button data-g="inc" aria-pressed="false">By income</button></div>
 <div class="sheet"><div class="ihead"><span>Statement</span><span class="ax"><span>1 disagree</span><span>agree 10</span></span><span style="text-align:right">Agree</span></div><div id="items"></div><div class="legend" id="itemleg"></div></div>
 <p class="note" id="itemnote" style="margin-top:8px"></p>
+<div class="wdtm"><b>What does that mean?</b> Housing is the one thing almost everyone agrees on: more than nine in ten say there is not enough affordable housing, and three in four want tighter rules on holiday lets. People part ways on who is to blame and who belongs, not on whether there is a problem.</div>
+
 </div></section>
 
 <section class="band alt" id="dims"><div class="wrap">
@@ -198,6 +210,8 @@ select:focus-visible,button:focus-visible,a:focus-visible{outline-color:var(--ha
 <h2>Behind the 13 answers lie four attitudes: opposition, representation, localism and support</h2>
 <div class="two g2" style="margin-bottom:18px"><p style="max-width:none;margin:0">Answers to the 13 statements are not independent. Someone who thinks holiday lets damage the community usually also thinks there are too many second homes locally and wants holiday lets restricted: these answers rise and fall together. Looking across all respondents for statements that move together in this way reveals four broader attitudes, each a bundle of related opinions that people tend to hold as a package.</p><p style="max-width:none;margin:0">Each respondent then gets a score on each attitude, from strongly held to hardly held at all. This makes it possible to compare groups on four clear measures rather than 13 separate statements. Below, each attitude is described with the statements that define it.</p></div>
 <div class="two g2" id="dimlist"></div>
+<div class="wdtm"><b>What does that mean?</b> Most people do not hold 13 separate opinions but four broad views: if you know how someone answers one statement in a bundle, you can guess the others. The first two views are solid; localism and positive views are less certain, so read results for them with more caution.</div>
+
 <details class="spec"><summary>For specialists: loadings and the number of dimensions</summary>
 <div class="two" style="margin-top:6px">
  <div><div class="scroll"><table class="t heat" id="tload"></table></div><p class="note" id="loadnote"></p></div>
@@ -214,6 +228,8 @@ select:focus-visible,button:focus-visible,a:focus-visible{outline-color:var(--ha
 <p>Average score on each attitude by group. 0 is the average respondent; positive scores mean more of the attitude, negative less. The line around each dot shows how certain the average is: where lines do not overlap, the groups clearly differ.</p>
 <div class="controls" id="gfac"><button data-f="F1" aria-pressed="true">Opposition</button><button data-f="F2" aria-pressed="false">Representation</button><button data-f="F3" aria-pressed="false">Localism</button><button data-f="F4" aria-pressed="false">Positive views</button></div>
 <div class="two g2" id="gcharts"></div>
+<div class="wdtm"><b>What does that mean?</b> Pick one Cornish and one British respondent at random: the Cornish one is more opposed to second homes about two times in three. A real difference, but not the whole story: age matters too. Under-35s who are not Cornish are about as opposed as Cornish people over 35.</div>
+
 </div></section>
 
 <section class="band alt" id="axes"><div class="wrap">
@@ -226,6 +242,8 @@ select:focus-visible,button:focus-visible,a:focus-visible{outline-color:var(--ha
  <li><b>Feeling represented: identity makes no difference</b>Age and income do: people aged 25–34 and those on low incomes feel least represented by government.</li>
  <li><b>Identity does not matter more for the young</b>The gap between Cornish and other respondents is about the same under and over 35. Nation and generation add up rather than reinforce each other.</li>
 </ul>
+<div class="wdtm"><b>What does that mean?</b> Being young and being Cornish each push opposition up, on their own. A young Cornish person tends to be the most opposed and an older non-Cornish person the least, with the two effects simply adding up. On localism, age wins: a 25-year-old who is not Cornish is typically more localist than a 60-year-old who is.</div>
+
 <div class="two">
  <div>
   <h3>Does a difference survive a fair comparison?</h3>
@@ -260,6 +278,8 @@ select:focus-visible,button:focus-visible,a:focus-visible{outline-color:var(--ha
   <p class="note" id="iccnote"></p>
  </div>
 </div>
+
+<div class="wdtm"><b>What does that mean?</b> Districts that look more localist simply had more young and Cornish people answering. Two people of the same age, identity and income tend to think alike whether they live where houses are dear or cheap, on the coast or inland.</div>
 <details class="spec"><summary>For specialists: multilevel models</summary><div class="scroll" style="margin-top:6px"><table class="t" id="tml"></table></div>
 <p class="note">Linear mixed models with a random intercept for postal district (<span id="mln"></span>) and all demographic controls. Intraclass correlation (ICC): the share of variance between districts, before and after controls.</p></details>
 </div></section>
